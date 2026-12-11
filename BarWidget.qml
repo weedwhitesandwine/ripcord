@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 // This file is itself called BarWidget.qml and `import "."` makes the plugin
 // directory a module, so the shell's BarWidget has to be namespaced or the
 // type would resolve to this file.
@@ -75,7 +76,7 @@ Ui.BarWidget {
   // changes shape *and* colour is readable out of the corner of an eye.
   readonly property color stateColor: RipcordState.armed
     ? (RipcordState.rehearsal ? RipcordState.holdColor : RipcordState.liveColor)
-    : (root.bar ? root.bar.barForeground : Color.foreground)
+    : (root.bar ? root.bar.barForeground : Commons.Color.foreground)
 
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
